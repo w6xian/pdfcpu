@@ -23,7 +23,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/pdfcpu/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/log"
 )
 
 // PDF defines the following filters. See also 7.4 in the PDF spec.

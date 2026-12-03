@@ -22,11 +22,11 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
-	"github.com/pdfcpu/pdfcpu/pkg/cli"
-	"github.com/pdfcpu/pdfcpu/pkg/font"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/cli"
+	"github.com/w6xian/pdfcpu/pkg/font"
+	"github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 	"github.com/spf13/cobra"
 )
 

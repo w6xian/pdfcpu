@@ -22,9 +22,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/color"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // AnnotationFlags represents the PDF annotation flags.

@@ -25,8 +25,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // TestParseImportDetailsReportsClauseContext verifies malformed clauses identify their position.

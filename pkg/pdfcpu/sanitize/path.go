@@ -22,7 +22,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/pdfcpu/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/log"
 )
 
 func logDebugError(s string, err error) error {

@@ -25,13 +25,13 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/font"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color"
-	pdffont "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/font"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/format"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/font"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/color"
+	pdffont "github.com/w6xian/pdfcpu/pkg/pdfcpu/font"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/format"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // TextField defines a text form field and its visual appearance.

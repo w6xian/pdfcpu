@@ -27,12 +27,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/internal/fileutil"
-	"github.com/pdfcpu/pdfcpu/pkg/filter"
-	"github.com/pdfcpu/pdfcpu/pkg/font"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/fault"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/fileutil"
+	"github.com/w6xian/pdfcpu/pkg/filter"
+	"github.com/w6xian/pdfcpu/pkg/font"
+	"github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/fault"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 const (

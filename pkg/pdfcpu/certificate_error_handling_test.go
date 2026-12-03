@@ -25,8 +25,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/pkcs7"
 )
 
 func writeCertificateErrorTestFile(t *testing.T, name string, bb []byte) string {

@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 func inlineImageLengthTestPDF(headerVersion, catalogVersion string) []byte {

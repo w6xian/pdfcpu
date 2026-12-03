@@ -28,8 +28,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 	"github.com/spf13/cobra"
 )
 

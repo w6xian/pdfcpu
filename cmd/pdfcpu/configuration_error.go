@@ -20,7 +20,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/api"
 )
 
 type configurationSchemaCommandError struct {

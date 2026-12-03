@@ -23,8 +23,8 @@ import (
 	"strings"
 	"testing"
 
-	pdfcpuLog "github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	pdfcpuLog "github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 func invalidLazyObject() types.Object {

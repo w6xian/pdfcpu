@@ -27,7 +27,7 @@ import (
 	"time"
 
 	"github.com/hhrutter/tiff"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 func TestImportImagesRejectsCyclicTIFF(t *testing.T) {

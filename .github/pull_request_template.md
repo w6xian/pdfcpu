@@ -12,10 +12,10 @@
    - Pull requests created substantially by AI tools will be rejected.
    - Disclose any AI assistance with an `Assisted-by:` or `Co-authored-by:` trailer naming the tool.
    - Do not add AI instruction files such as `AGENTS.md` or `CLAUDE.md`.
-   - See [CONTRIBUTING.md](https://github.com/pdfcpu/pdfcpu/blob/master/CONTRIBUTING.md) for details.
+   - See [CONTRIBUTING.md](https://github.com/w6xian/pdfcpu/blob/master/CONTRIBUTING.md) for details.
 
 6. Accept the Developer Certificate of Origin when the CLA Assistant check asks for it.
 
-7. Do not use a pull request for a security vulnerability. Follow [SECURITY.md](https://github.com/pdfcpu/pdfcpu/blob/master/SECURITY.md) instead.
+7. Do not use a pull request for a security vulnerability. Follow [SECURITY.md](https://github.com/w6xian/pdfcpu/blob/master/SECURITY.md) instead.
 
 8. Fixes # ?

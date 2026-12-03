@@ -23,9 +23,9 @@ import (
 	"maps"
 	"strings"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 var errNameTreeDuplicateKey = errors.New("name: duplicate key")

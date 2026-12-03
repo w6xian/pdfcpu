@@ -31,11 +31,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
-	"github.com/pdfcpu/pdfcpu/pkg/cli"
-	pdfcpuLog "github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/fault"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/cli"
+	pdfcpuLog "github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/fault"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 type commandOutputErrorWriter struct {

@@ -21,7 +21,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/cli"
+	"github.com/w6xian/pdfcpu/pkg/cli"
 )
 
 // TestViewerPreferences verifies viewer preferences.

@@ -23,11 +23,11 @@ import (
 	"io"
 	"os"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/fault"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/fault"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 func optimize(c context.Context, rs io.ReadSeeker, w io.Writer, conf *model.Configuration, options ProgressOptions) error {

@@ -20,7 +20,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 // TestSignaturesValidateCommandRequiresOneInput verifies the command parser owns argument cardinality.

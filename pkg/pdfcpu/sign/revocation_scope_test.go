@@ -24,7 +24,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 // TestLeafRevocationDoesNotClaimParentAssessment verifies authenticated,

@@ -22,8 +22,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/color"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // Resize represents a page resize configuration.

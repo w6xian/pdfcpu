@@ -22,8 +22,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 // TestDecryptV4WithoutEncryptLength covers issue #1522 for 128-bit AES and RC4 without top-level Length.

@@ -23,8 +23,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/pdfcpu/pdfcpu/pkg/filter"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/pkg/filter"
+	"github.com/w6xian/pdfcpu/pkg/log"
 )
 
 // PDFFilter represents a PDF stream filter object.

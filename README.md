@@ -1,8 +1,8 @@
 # pdfcpu: PDF tooling for Go and the command line
 
-[![Test](https://github.com/pdfcpu/pdfcpu/workflows/Test/badge.svg)](https://github.com/pdfcpu/pdfcpu/actions)
-[![Coverage Status](https://coveralls.io/repos/github/pdfcpu/pdfcpu/badge.svg?branch=master)](https://coveralls.io/github/pdfcpu/pdfcpu?branch=master)
-[![Go Reference](https://pkg.go.dev/badge/github.com/pdfcpu/pdfcpu.svg)](https://pkg.go.dev/github.com/pdfcpu/pdfcpu)
+[![Test](https://github.com/w6xian/pdfcpu/workflows/Test/badge.svg)](https://github.com/w6xian/pdfcpu/actions)
+[![Coverage Status](https://coveralls.io/repos/github/w6xian/pdfcpu/badge.svg?branch=master)](https://coveralls.io/github/w6xian/pdfcpu?branch=master)
+[![Go Reference](https://pkg.go.dev/badge/github.com/w6xian/pdfcpu.svg)](https://pkg.go.dev/github.com/w6xian/pdfcpu)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-%23fe8e86?logo=githubsponsors)](https://github.com/sponsors/hhrutter)
 
@@ -15,6 +15,16 @@ encryption, signing, document assembly, content extraction, and other common PDF
 
 pdfcpu supports PDF versions through PDF 2.0 (ISO 32000-2). PDF 2.0 validation support is basic and continuously
 improving.
+
+---
+
+## 上游致谢 / Upstream
+
+本项目是 [pdfcpu](https://github.com/pdfcpu/pdfcpu) 的分支，模块路径为 `github.com/w6xian/pdfcpu`。
+特别感谢原作者 [Horst Rutter](https://github.com/hhrutter) 以及 [所有上游贡献者](https://github.com/pdfcpu/pdfcpu/graphs/contributors)，
+正是他们奠定了这个优秀的 PDF 处理库。本项目遵循上游的 Apache License 2.0 许可继续维护。
+
+原项目地址：https://github.com/pdfcpu/pdfcpu
 
 <p align="left">
   <a href="https://pdfa.org"><img src="resources/pdfa.png" width="75" align="middle"></a>
@@ -149,19 +159,19 @@ It focuses on correctness, robustness and independence from external dependencie
 
 ### Go API
 
-* Package documentation: https://pkg.go.dev/github.com/pdfcpu/pdfcpu
-* API documentation: https://pkg.go.dev/github.com/pdfcpu/pdfcpu/pkg/api
+* Package documentation: https://pkg.go.dev/github.com/w6xian/pdfcpu
+* API documentation: https://pkg.go.dev/github.com/w6xian/pdfcpu/pkg/api
 * Examples:
 
-  * https://github.com/pdfcpu/pdfcpu/tree/master/pkg/api/test
-  * https://github.com/pdfcpu/pdfcpu/tree/master/pkg/samples
+  * https://github.com/w6xian/pdfcpu/tree/master/pkg/api/test
+  * https://github.com/w6xian/pdfcpu/tree/master/pkg/samples
 
 ---
 
 ## Contributing
 
 Contributions are welcome. See the [contributing guidelines](CONTRIBUTING.md) and the
-[complete list of contributors](https://github.com/pdfcpu/pdfcpu/graphs/contributors).
+[complete list of contributors](https://github.com/w6xian/pdfcpu/graphs/contributors).
 
 ### Reporting PDF issues
 

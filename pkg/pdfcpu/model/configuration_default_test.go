@@ -26,8 +26,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/font"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/fault"
+	"github.com/w6xian/pdfcpu/pkg/font"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/fault"
 )
 
 func isolatedDefaultConfigurationRoot(t *testing.T) string {

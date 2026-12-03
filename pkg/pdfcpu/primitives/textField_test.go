@@ -23,10 +23,10 @@ import (
 	"strings"
 	"testing"
 
-	corefont "github.com/pdfcpu/pdfcpu/pkg/font"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	corefont "github.com/w6xian/pdfcpu/pkg/font"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/color"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 func TestFormFontAcceptsFractionalSize(t *testing.T) {

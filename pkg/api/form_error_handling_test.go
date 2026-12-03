@@ -29,9 +29,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/form"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 func formTestInputFile() string {

@@ -19,8 +19,8 @@ package model
 import (
 	"context"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 func (e entry) key() string {

@@ -19,7 +19,7 @@ package model
 import (
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 func TestEqualObjectsRejectsUnloadedSecondStream(t *testing.T) {

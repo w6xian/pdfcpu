@@ -24,10 +24,10 @@ import (
 	"os"
 	"sort"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/fault"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/fault"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
 )
 
 func validateAnnotationRenderer(ar model.AnnotationRenderer) error {

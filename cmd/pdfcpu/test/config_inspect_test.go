@@ -25,7 +25,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/api"
 )
 
 func assertInspectionLines(t *testing.T, output []byte, lines ...string) {

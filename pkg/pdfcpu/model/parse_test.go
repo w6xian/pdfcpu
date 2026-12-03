@@ -25,7 +25,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // TestObjectParserRegularSpaceBytes preserves bytes outside the six PDF whitespace characters.

@@ -21,9 +21,9 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/draw"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/color"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/draw"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // BookletType identifies a booklet layout strategy.

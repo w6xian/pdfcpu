@@ -48,7 +48,7 @@ Signature validation is under active development and is being reworked for v0.17
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Use [GitHub private vulnerability reporting](https://github.com/pdfcpu/pdfcpu/security/advisories/new), or email
+Use [GitHub private vulnerability reporting](https://github.com/w6xian/pdfcpu/security/advisories/new), or email
 [security@pdfcpu.io](mailto:security@pdfcpu.io) if you cannot use GitHub reporting.
 
 Please include what you know:
@@ -102,7 +102,7 @@ available fixes or mitigations, and any ongoing exploitation. Please allow time 
 publishing technical details. This is a request for coordination, not a requirement for an indefinite embargo.
 
 Confirmed vulnerabilities are normally published through
-[GitHub Security Advisories](https://github.com/pdfcpu/pdfcpu/security/advisories), with affected versions, impact,
+[GitHub Security Advisories](https://github.com/w6xian/pdfcpu/security/advisories), with affected versions, impact,
 the fixed release or available mitigations, and upgrade guidance. A CVE ID is normally requested through GitHub when an
 advisory is published. Urgent protective guidance may be published before a fix is available. Reporter credit is
 included with the reporter's consent.

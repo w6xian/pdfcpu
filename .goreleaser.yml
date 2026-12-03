@@ -6,7 +6,7 @@ builds:
       - CGO_ENABLED=0
       - GOWORK=off
     ldflags:
-      - '-s -w -X main.version={{.Version}} -X github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.VersionStr={{.Version}} -X main.commit={{.ShortCommit}} -X main.date={{.Date}}'
+      - '-s -w -X main.version={{.Version}} -X github.com/w6xian/pdfcpu/pkg/pdfcpu/model.VersionStr={{.Version}} -X main.commit={{.ShortCommit}} -X main.date={{.Date}}'
     goos:
       - linux
       - darwin

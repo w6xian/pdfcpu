@@ -21,8 +21,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/pdfcpu/pdfcpu/internal/filter/lzw"
-	"github.com/pdfcpu/pdfcpu/pkg/log"
+	"github.com/w6xian/pdfcpu/internal/filter/lzw"
+	"github.com/w6xian/pdfcpu/pkg/log"
 )
 
 type lzwDecode struct {

@@ -22,7 +22,7 @@ import (
 	"image/jpeg"
 	"io"
 
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/safemath"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/safemath"
 )
 
 type dctDecode struct {

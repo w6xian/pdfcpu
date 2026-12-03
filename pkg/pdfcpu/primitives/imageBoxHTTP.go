@@ -24,7 +24,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/internal/netutil"
+	"github.com/w6xian/pdfcpu/internal/netutil"
 )
 
 func imageBoxRemoteURL(s string) (*url.URL, bool, error) {

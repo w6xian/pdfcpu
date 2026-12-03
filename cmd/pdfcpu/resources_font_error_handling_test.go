@@ -22,7 +22,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/api"
+	"github.com/w6xian/pdfcpu/pkg/api"
 )
 
 func TestHandleInstallFontsCommandPreservesAPIInputErrors(t *testing.T) {

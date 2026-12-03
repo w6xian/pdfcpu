@@ -20,7 +20,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/pdfcpu/pdfcpu/pkg/cli"
+	"github.com/w6xian/pdfcpu/pkg/cli"
 )
 
 func prepareForAttachmentTest(t *testing.T) error {

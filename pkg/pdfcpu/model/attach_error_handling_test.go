@@ -23,8 +23,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/pkg/filter"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/pkg/filter"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 func attachmentErrorContext() *Context {

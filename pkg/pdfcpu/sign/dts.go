@@ -31,10 +31,10 @@ import (
 	"slices"
 	"time"
 
-	"github.com/pdfcpu/pdfcpu/internal/contextutil"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7"
-	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types"
+	"github.com/w6xian/pdfcpu/internal/contextutil"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/model"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/pkcs7"
+	"github.com/w6xian/pdfcpu/pkg/pdfcpu/types"
 )
 
 // AlgorithmIdentifier represents an RFC 3161 message-imprint algorithm.
