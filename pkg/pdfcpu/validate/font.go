@@ -1449,7 +1449,12 @@ func fixFontObjNr(m1 map[string]string, m2 map[string]types.IndirectRef, d types
 				continue
 			}
 		}
-		d[k] = nil
+		// pdf-i fork patch: 保留原字体引用，而不是置 null。
+		// 该字体仍被页面内容流引用（如 CID 字体其 CIDSystemInfo 指向
+		// 结构损坏的间接对象时，relaxed 校验会误判为 missing font）。
+		// 置 null 会让写出阶段裁剪掉整个字体对象链，导致渲染乱码；
+		// 保留原引用则与源文件行为一致，由查看器自行处理。
+		model.ShowSkipped(fmt.Sprintf("missing font: %s %s, keeping original resource entry", k, v))
 	}
 }
 

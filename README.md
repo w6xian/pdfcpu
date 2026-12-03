@@ -206,6 +206,19 @@ Gopher artwork by [Renee French](https://www.instagram.com/reneefrenchphoto)
 
 ---
 
+## Fork patches
+
+基于上游 `github.com/pdfcpu/pdfcpu` 的本地修改：
+
+- **`pkg/pdfcpu/validate/font.go` `fixFontObjNr`**：字体在 relaxed 校验中被误判为
+  "missing font" 时，不再把页面资源字典条目置 `null`，而是保留原引用。
+  背景：部分数电票（电子发票）的 CID 字体其 CIDSystemInfo 指向结构损坏的间接对象，
+  会被 relaxed 校验误判；原逻辑置 null 后，写出阶段把整条字体对象链当作不可达对象
+  裁剪掉，内容流仍引用该字体，最终渲染乱码。保留原引用与源文件行为一致，由查看器
+  自行处理。详见 `fixFontObjNr` 内注释。
+
+---
+
 ## License
 
 Apache License 2.0
